@@ -1,0 +1,38 @@
+﻿
+   Symfony\Component\ErrorHandler\Error\FatalError 
+
+  Could not check compatibility between App\Filament\Resources\Categories\CategoryResource::form(Filament\Schemas\Schema $schema): Filament\Schemas\Schema and Filament\Resources\Resource::form(Filament\Forms\Form $form): Filament\Forms\Form, because class Filament\Schemas\Schema is not available
+
+  at app\Filament\Resources\Categories\CategoryResource.php:26
+     22Γûò     protected static ?string $navigationLabel = 'Kategori';
+     23Γûò 
+     24Γûò     protected static ?string $navigationIcon = 'heroicon-o-rectangle-stack';
+     25Γûò 
+  Γ₧£  26Γûò     public static function form(Schema $schema): Schema
+     27Γûò     {
+     28Γûò         return CategoryForm::configure($schema);
+     29Γûò     }
+     30Γûò
+
+
+   Whoops\Exception\ErrorException 
+
+  Could not check compatibility between App\Filament\Resources\Categories\CategoryResource::form(Filament\Schemas\Schema $schema): Filament\Schemas\Schema and Filament\Resources\Resource::form(Filament\Forms\Form $form): Filament\Forms\Form, because class Filament\Schemas\Schema is not available
+
+  at app\Filament\Resources\Categories\CategoryResource.php:26
+     22Γûò     protected static ?string $navigationLabel = 'Kategori';
+     23Γûò 
+     24Γûò     protected static ?string $navigationIcon = 'heroicon-o-rectangle-stack';
+     25Γûò 
+  Γ₧£  26Γûò     public static function form(Schema $schema): Schema
+     27Γûò     {
+     28Γûò         return CategoryForm::configure($schema);
+     29Γûò     }
+     30Γûò
+
+  1   vendor\filp\whoops\src\Whoops\Run.php:520
+      Whoops\Run::handleError("Could not check compatibility between App\Filament\Resources\Categories\CategoryResource::form(Filament\Schemas\Schema $schema): Filament\Schemas\Schema and Filament\Resources\Resource::form(Filament\Forms\Form $form): Filament\Forms\Form, because class Filament\Schemas\Schema is not available", "C:\laragon\www\tuku_mangan\app\Filament\Resources\Categories\CategoryResource.php")
+
+  2   [internal]:0
+      Whoops\Run::handleShutdown()
+

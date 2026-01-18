@@ -1,0 +1,38 @@
+﻿
+   Symfony\Component\ErrorHandler\Error\FatalError 
+
+  Could not check compatibility between App\Filament\Resources\Products\ProductResource::form(App\Filament\Resources\Products\Form $form): App\Filament\Resources\Products\Form and Filament\Resources\Resource::form(Filament\Forms\Form $form): Filament\Forms\Form, because class App\Filament\Resources\Products\Form is not available
+
+  at app\Filament\Resources\Products\ProductResource.php:29
+     25Γûò 
+     26Γûò     // Mengubah ikon navigasi menjadi tas belanja (Heroicon Outlined Shopping Bag) [cite: 171]
+     27Γûò     protected static ?string $navigationIcon = 'heroicon-o-shopping-bag';
+     28Γûò 
+  Γ₧£  29Γûò     public static function form(Form $form): Form
+     30Γûò     {
+     31Γûò         // Memanggil konfigurasi form dari ProductForm.php [cite: 174]
+     32Γûò         return ProductForm::configure($form);
+     33Γûò     }
+
+
+   Whoops\Exception\ErrorException 
+
+  Could not check compatibility between App\Filament\Resources\Products\ProductResource::form(App\Filament\Resources\Products\Form $form): App\Filament\Resources\Products\Form and Filament\Resources\Resource::form(Filament\Forms\Form $form): Filament\Forms\Form, because class App\Filament\Resources\Products\Form is not available
+
+  at app\Filament\Resources\Products\ProductResource.php:29
+     25Γûò 
+     26Γûò     // Mengubah ikon navigasi menjadi tas belanja (Heroicon Outlined Shopping Bag) [cite: 171]
+     27Γûò     protected static ?string $navigationIcon = 'heroicon-o-shopping-bag';
+     28Γûò 
+  Γ₧£  29Γûò     public static function form(Form $form): Form
+     30Γûò     {
+     31Γûò         // Memanggil konfigurasi form dari ProductForm.php [cite: 174]
+     32Γûò         return ProductForm::configure($form);
+     33Γûò     }
+
+  1   vendor\filp\whoops\src\Whoops\Run.php:520
+      Whoops\Run::handleError("Could not check compatibility between App\Filament\Resources\Products\ProductResource::form(App\Filament\Resources\Products\Form $form): App\Filament\Resources\Products\Form and Filament\Resources\Resource::form(Filament\Forms\Form $form): Filament\Forms\Form, because class App\Filament\Resources\Products\Form is not available", "C:\laragon\www\tuku_mangan\app\Filament\Resources\Products\ProductResource.php")
+
+  2   [internal]:0
+      Whoops\Run::handleShutdown()
+

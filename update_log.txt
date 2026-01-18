@@ -1,0 +1,23 @@
+Loading composer repositories with package information
+Updating dependencies
+Nothing to modify in lock file
+Installing dependencies from lock file (including require-dev)
+Package operations: 5 installs, 52 updates, 19 removals
+    0 [>-------------]
+> Illuminate\Foundation\ComposerScripts::prePackageUninstall
+Script Illuminate\Foundation\ComposerScripts::prePackageUninstall handling the pre-package-uninstall event terminated with an exception
+
+In platform_check.php line 22:
+                     
+  Composer detected  
+   issues in your p  
+  latform: Your Com  
+  poser dependencie  
+  s require a PHP v  
+  ersion ">= 8.2.0"  
+  . You are running  
+   8.1.10.           
+                     
+
+update [--with WITH] [--prefer-source] [--prefer-dist] [--prefer-install PREFER-INSTALL] [--dry-run] [--dev] [--no-dev] [--lock] [--no-install] [--no-audit] [--audit-format AUDIT-FORMAT] [--no-autoloader] [--no-suggest] [--no-progress] [-w|--with-dependencies] [-W|--with-all-dependencies] [-v|vv|vvv|--verbose] [-o|--optimize-autoloader] [-a|--classmap-authoritative] [--apcu-autoloader] [--apcu-autoloader-prefix APCU-AUTOLOADER-PREFIX] [--ignore-platform-req IGNORE-PLATFORM-REQ] [--ignore-platform-reqs] [--prefer-stable] [--prefer-lowest] [-i|--interactive] [--root-reqs] [--] [<packages>...]
+

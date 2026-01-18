@@ -1,0 +1,38 @@
+﻿
+   Symfony\Component\ErrorHandler\Error\FatalError 
+
+  Type of App\Filament\Resources\Categories\CategoryResource::$navigationIcon must be ?string (as in class Filament\Resources\Resource)
+
+  at app\Filament\Resources\Categories\CategoryResource.php:18
+     14Γûò use Filament\Schemas\Schema;
+     15Γûò use Filament\Support\Icons\Heroicon;
+     16Γûò use Filament\Tables\Table;
+     17Γûò 
+  Γ₧£  18Γûò class CategoryResource extends Resource
+     19Γûò {
+     20Γûò     protected static ?string $model = Category::class;
+     21Γûò 
+     22Γûò     protected static ?string $navigationLabel = 'Kategori';
+
+
+   Whoops\Exception\ErrorException 
+
+  Type of App\Filament\Resources\Categories\CategoryResource::$navigationIcon must be ?string (as in class Filament\Resources\Resource)
+
+  at app\Filament\Resources\Categories\CategoryResource.php:18
+     14Γûò use Filament\Schemas\Schema;
+     15Γûò use Filament\Support\Icons\Heroicon;
+     16Γûò use Filament\Tables\Table;
+     17Γûò 
+  Γ₧£  18Γûò class CategoryResource extends Resource
+     19Γûò {
+     20Γûò     protected static ?string $model = Category::class;
+     21Γûò 
+     22Γûò     protected static ?string $navigationLabel = 'Kategori';
+
+  1   vendor\filp\whoops\src\Whoops\Run.php:520
+      Whoops\Run::handleError("Type of App\Filament\Resources\Categories\CategoryResource::$navigationIcon must be ?string (as in class Filament\Resources\Resource)", "C:\laragon\www\tuku_mangan\app\Filament\Resources\Categories\CategoryResource.php")
+
+  2   [internal]:0
+      Whoops\Run::handleShutdown()
+

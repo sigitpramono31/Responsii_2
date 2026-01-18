@@ -10,9 +10,8 @@ use App\Filament\Resources\Products\Schemas\ProductForm;
 use App\Filament\Resources\Products\Tables\ProductsTable;
 use App\Models\Product;
 use BackedEnum;
+use Filament\Forms\Form;
 use Filament\Resources\Resource;
-use Filament\Schemas\Schema;
-use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Table;
 
 class ProductResource extends Resource
@@ -24,12 +23,12 @@ class ProductResource extends Resource
     protected static ?string $navigationLabel = 'Produk';
 
     // Mengubah ikon navigasi menjadi tas belanja (Heroicon Outlined Shopping Bag) [cite: 171]
-    protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedShoppingBag;
+    protected static ?string $navigationIcon = 'heroicon-o-shopping-bag';
 
-    public static function form(Schema $schema): Schema
+    public static function form(Form $form): Form
     {
         // Memanggil konfigurasi form dari ProductForm.php [cite: 174]
-        return ProductForm::configure($schema);
+        return ProductForm::configure($form);
     }
 
     public static function table(Table $table): Table

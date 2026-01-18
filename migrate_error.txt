@@ -1,0 +1,9 @@
+﻿
+Warning: PHP Startup: Unable to load dynamic library 'intl' (tried: C:\Users\MSI Laptop\.config\herd-lite\bin\php\php84\ext\intl (The specified module could not be found), C:\Users\MSI Laptop\.config\herd-lite\bin\php\php84\ext\php_intl.dll (The specified module could not be found)) in Unknown on line 0
+
+Warning: require(C:\laragon\www\tuku_mangan/vendor/autoload.php): Failed to open stream: No such file or directory in C:\laragon\www\tuku_mangan\artisan on line 10
+
+Fatal error: Uncaught Error: Failed opening required 'C:\laragon\www\tuku_mangan/vendor/autoload.php' (include_path='.;C:\php\pear') in C:\laragon\www\tuku_mangan\artisan:10
+Stack trace:
+#0 {main}
+  thrown in C:\laragon\www\tuku_mangan\artisan on line 10

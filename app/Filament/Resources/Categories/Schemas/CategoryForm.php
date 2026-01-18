@@ -2,16 +2,15 @@
 
 namespace App\Filament\Resources\Categories\Schemas;
 
-use Dom\Text;
-use Filament\Schemas\Schema;
+use Filament\Forms\Form;
 use Filament\Forms\Components\TextInput;
 
 class CategoryForm
 {
-    public static function configure(Schema $schema): Schema
+    public static function configure(Form $form): Form
     {
-        return $schema
-            ->components([
+        return $form
+            ->schema([
                 TextInput::make('name')
                     ->label('Category Name')
                     ->required()
